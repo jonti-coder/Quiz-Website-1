@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modernes Login- und Registrierungsformular">
+  <title>Quiz Website– Login & Registrierung</title>
+  <link rel="stylesheet" href="../css/stylesheet_Login-Registration.css">
+  
+</head>
+<body>
+  <main class="page">
+    <section class="auth-card" aria-label="Account">
+      <div class="brand">
+        <div class="brand-mark">A</div>
+        <span>ACCOUNTS</span>
+      </div>
+
+      <div class="intro">
+        <p class="eyebrow">WILLKOMMEN</p>
+        <h1 id="heading">Schön, dass du<br><span>zurück bist.</span></h1>
+        <p class="subtitle" id="subtitle">Melde dich an, um fortzufahren.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Anmeldeart">
+        <button class="tab active" id="loginTab" role="tab" aria-selected="true" type="button">Login</button>
+        <button class="tab" id="registerTab" role="tab" aria-selected="false" type="button">Registrieren</button>
+        <span class="tab-indicator" id="tabIndicator"></span>
+      </div>
+
+      <div class="notice" id="notice" role="status" aria-live="polite"></div>
+
+      <form id="authForm" novalidate>
+        <div class="field hidden" id="usernameField">
+          <label for="username">Benutzername</label>
+          <div class="input-wrap">
+            <span class="field-icon">◎</span>
+            <input id="username" name="username" type="text" placeholder="Dein Benutzername" autocomplete="username" minlength="3">
+          </div>
+          <small class="error" id="usernameError"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">E-Mail-Adresse</label>
+          <div class="input-wrap">
+            <span class="field-icon">✉</span>
+            <input id="email" name="email" type="email" placeholder="name@beispiel.de" autocomplete="email" required>
+          </div>
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="field">
+          <div class="label-row">
+            <label for="password">Passwort</label>
+            <a href="#" id="forgotLink">Passwort vergessen?</a>
+          </div>
+          <div class="input-wrap">
+            <span class="field-icon">⌑</span>
+            <input id="password" name="password" type="password" placeholder="Dein Passwort" autocomplete="current-password" required>
+            <button class="toggle-password" type="button" data-target="password" aria-label="Passwort anzeigen">Anzeigen</button>
+          </div>
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <div class="field hidden" id="confirmField">
+          <label for="confirmPassword">Passwort bestätigen</label>
+          <div class="input-wrap">
+            <span class="field-icon">⌑</span>
+            <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Passwort wiederholen" autocomplete="new-password">
+            <button class="toggle-password" type="button" data-target="confirmPassword" aria-label="Passwort anzeigen">Anzeigen</button>
+          </div>
+          <small class="error" id="confirmError"></small>
+        </div>
+
+        <label class="remember" id="rememberRow">
+          <input type="checkbox" id="remember">
+          <span class="checkmark"></span>
+          <span>Angemeldet bleiben</span>
+        </label>
+
+        <button class="submit-btn" id="submitBtn" type="submit">
+          <span id="submitText">Anmelden</span><span class="arrow">→</span>
+        </button>
+      </form>
+
+      <p class="switch-copy" id="switchCopy">Noch kein Konto? <button type="button" id="switchLink">Jetzt registrieren</button></p>
+      <p class="footer-note">Mit der Nutzung stimmst du unseren <a href="#">Nutzungsbedingungen</a> zu.</p>
+    </section>
+
+    <aside class="visual-panel">
+      <div class="visual-glow"></div>
+      <div class="visual-content">
+        <div class="pill"><span class="status-dot"></span>QUIZ-CHALLENGE</div>
+        <h2>Wissen<br>Testen.<br><span>Punkten.</span></h2>
+        <p>Stelle dich spannenden Fragen aus Film, Musik, Sport und Deutschland.</p>
+      </div>
+      </div>
+      <div class="decor decor-one"></div>
+      <div class="decor decor-two"></div>
+    </aside>
+
+    <script>
+      const form = document.getElementById("authForm");
+        const loginTab = document.getElementById("loginTab");
+        const registerTab = document.getElementById("registerTab");
+        const tabs = document.querySelector(".tabs");
+        const usernameField = document.getElementById("usernameField");
+        const confirmField = document.getElementById("confirmField");
+        const rememberRow = document.getElementById("rememberRow");
+        const forgotLink = document.getElementById("forgotLink");
+        const notice = document.getElementById("notice");
+
+        let mode = "login";
+
+        function setMode(nextMode) {
+          mode = nextMode;
+          const registering = mode === "register";
+          tabs.classList.toggle("register", registering);
+          loginTab.classList.toggle("active", !registering);
+          registerTab.classList.toggle("active", registering);
+          loginTab.setAttribute("aria-selected", String(!registering));
+          registerTab.setAttribute("aria-selected", String(registering));
+          usernameField.classList.toggle("hidden", !registering);
+          confirmField.classList.toggle("hidden", !registering);
+          rememberRow.classList.toggle("hidden", registering);
+          forgotLink.classList.toggle("hidden", registering);
+          document.getElementById("heading").innerHTML = registering
+            ? 'Erstelle deinen<br><span>Account.</span>'
+            : 'Schön, dass du<br><span>zurück bist.</span>';
+          document.getElementById("subtitle").textContent = registering
+            ? "Registriere dich und starte direkt durch."
+            : "Melde dich an, um fortzufahren.";
+          document.getElementById("submitText").textContent = registering ? "Konto erstellen" : "Anmelden";
+          document.getElementById("switchCopy").innerHTML = registering
+            ? 'Du hast bereits ein Konto? <button type="button" id="switchLink">Jetzt anmelden</button>'
+            : 'Noch kein Konto? <button type="button" id="switchLink">Jetzt registrieren</button>';
+          document.getElementById("password").setAttribute("autocomplete", registering ? "new-password" : "current-password");
+          document.getElementById("email").value = "";
+          document.getElementById("password").value = "";
+          document.getElementById("confirmPassword").value = "";
+          document.getElementById("username").value = "";
+          clearErrors();
+          showNotice("", "");
+          document.getElementById("switchLink").addEventListener("click", () => setMode(registering ? "login" : "register"));
+        }
+
+        loginTab.addEventListener("click", () => setMode("login"));
+        registerTab.addEventListener("click", () => setMode("register"));
+        document.getElementById("switchLink").addEventListener("click", () => setMode("register"));
+
+        document.querySelectorAll(".toggle-password").forEach(button => {
+          button.addEventListener("click", () => {
+            const input = document.getElementById(button.dataset.target);
+            const visible = input.type === "text";
+            input.type = visible ? "password" : "text";
+            button.textContent = visible ? "Anzeigen" : "Verbergen";
+            button.setAttribute("aria-label", visible ? "Passwort anzeigen" : "Passwort verbergen");
+          });
+        });
+
+        function showNotice(message, type) {
+          notice.textContent = message;
+          notice.className = message ? `notice show ${type}` : "notice";
+        }
+        function clearErrors() {
+          document.querySelectorAll(".error").forEach(el => el.textContent = "");
+        }
+        function error(id, message) { document.getElementById(id).textContent = message; }
+
+        function getUsers() {
+          try { return JSON.parse(localStorage.getItem("demoUsers") || "[]"); }
+          catch { return []; }
+        }
+        function saveUsers(users) {
+          localStorage.setItem("demoUsers", JSON.stringify(users));
+        }
+
+        form.addEventListener("submit", event => {
+          event.preventDefault();
+          clearErrors();
+          showNotice("", "");
+
+          const email = document.getElementById("email").value.trim().toLowerCase();
+          const password = document.getElementById("password").value;
+          let valid = true;
+
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            error("emailError", "Bitte gib eine gültige E-Mail-Adresse ein.");
+            valid = false;
+          }
+          if (password.length < 8) {
+            error("passwordError", "Das Passwort muss mindestens 8 Zeichen haben.");
+            valid = false;
+          }
+
+          const users = getUsers();
+
+          if (mode === "register") {
+            const username = document.getElementById("username").value.trim();
+            const confirm = document.getElementById("confirmPassword").value;
+            if (username.length < 3) {
+              error("usernameError", "Der Benutzername muss mindestens 3 Zeichen haben.");
+              valid = false;
+            }
+            if (confirm !== password) {
+              error("confirmError", "Die Passwörter stimmen nicht überein.");
+              valid = false;
+            }
+            if (users.some(user => user.email === email)) {
+              error("emailError", "Für diese E-Mail-Adresse gibt es bereits ein Konto.");
+              valid = false;
+            }
+            if (!valid) return;
+
+            users.push({ username, email, password });
+            saveUsers(users);
+            showNotice("Konto erstellt! Du kannst dich jetzt mit deinen Daten anmelden.", "success");
+            setMode("login");
+            document.getElementById("email").value = email;
+            showNotice("Registrierung erfolgreich. Melde dich jetzt an.", "success");
+          } else {
+            if (!valid) return;
+            const user = users.find(item => item.email === email && item.password === password);
+            if (!user) {
+              showNotice("E-Mail-Adresse oder Passwort ist nicht korrekt. (Demo-Login)", "error-notice");
+              return;
+            }
+            showNotice(`Willkommen zurück, ${user.username}! Du bist erfolgreich angemeldet.`, "success");
+            window.location.href = "../menü/menu.html";
+          } 
+        });
+
+        forgotLink.addEventListener("click", event => {
+          event.preventDefault();
+          showNotice("Demo: Für einen echten Passwort-Reset brauchst du einen Server und einen E-Mail-Versand.", "error-notice");
+        });
+
+
+    </script>
+  </main>
+</body>
+</html>

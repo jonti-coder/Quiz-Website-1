@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Website-Germany</title>
+    <link rel="stylesheet" href="../css/stylesheet_Germany_Quiz.css">
+</head>
+<body>
+
+    <header>
+        <h1>Willkommen zum Deutschland Quiz!</h1>
+        <div class="quiz-info">
+            <p>Beantworte die folgenden Fragen:</p>
+        </div>
+
+        <div class="menu-btn">
+            <a class="menue-button" href="../menu.html">Menu</a>
+        </div>
+
+
+    </header>
+
+    <div class="quiz-container">
+
+        <div class="card">
+            <h2>Wie viele Bundesländer hat Deutschland?</h2>
+            <div>Bitte tippe die richtige Anzahl ein.</div>
+
+            <input class="form-control" type="number" id="federalStates" placeholder="Anzahl der Bundesländer">
+            <button onclick="checkAnswer1()">Antwort überprüfen</button>
+            <div id="result1"></div>
+        </div>
+
+
+        <div class="card">
+            <h2>Was ist die Hauptstadt von Deutschland?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+            
+            <label>
+                <input type="radio" name="capital" value="Hamburg"> Hamburg
+            </label>
+
+            <label>
+                <input type="radio" name="capital" value="München"> München
+            </label>
+
+            <label>
+                <input type="radio" name="capital" value="Berlin"> Berlin  
+            </label>
+
+            <label>
+                <input type="radio" name="capital" value="Köln"> Köln   
+            </label>
+
+            <button onclick="checkAnswer2()">Antwort überprüfen</button>
+            <div id="result2"></div>
+        </div>
+        
+
+        <div class="card">
+
+            <h2>Welches Tier ist das Wappenelement von Deutschland?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="animal" value="Elefant"> Elefant
+            </label>
+
+            <label>
+                <input type="radio" name="animal" value="Löwe"> Löwe    
+            </label>
+
+            <label>
+                <input type="radio" name="animal" value="Bär"> Bär  
+            </label>
+
+            <label>
+                <input type="radio" name="animal" value="Adler"> Adler
+            </label>
+
+            <button onclick="checkAnswer3()">Antwort überprüfen</button>
+            <div id="result3"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Wie viele Einwohner hat Deutschland?</h2>
+            <div>Bitte tippe die richtige Anzahl ein.</div>
+
+            <input class="form-control" type="number" id="population" placeholder="Anzahl der Einwohner">
+            <button onclick="checkAnswer4()">Antwort überprüfen</button>
+            <div id="result4"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Was ist der höchste Berg Deutschlands?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="mountain" value="Berg"> Watzmann
+            </label>
+
+            <label>
+                <input type="radio" name="mountain" value="Wand"> Zugspitze
+            </label>
+
+            <label>
+                <input type="radio" name="mountain" value="Gipfel"> Großer Arber
+            </label>
+
+            <label>
+                <input type="radio" name="mountain" value="Tal"> Feldberg
+            </label>
+
+            <button onclick="checkAnswer5()">Antwort überprüfen</button>
+            <div id="result5"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Welches ist das größte Bundesland Deutschlands?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="largestState" value="Bayern"> Bayern
+            </label>
+
+            <label>
+                <input type="radio" name="largestState" value="Brandenburg"> Brandenburg
+            </label>
+
+            <label>
+                <input type="radio" name="largestState" value="Niedersachsen"> Niedersachsen
+            </label>
+
+            <label>
+                <input type="radio" name="largestState" value="Schleswig-Holstein"> Schleswig-Holstein
+            </label>
+
+            <button onclick="checkAnswer6()">Antwort überprüfen</button>
+            <div id="result6"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>In welchem Jahr fiel die Berliner Mauer?</h2>
+            <div>Bitte tippe die richtige Jahreszahl ein.</div>
+            <input class="form-control" type="number" id="berlinerMauer" placeholder="Jahreszahl">
+            <button onclick="checkAnswer7()">Antwort überprüfen</button>
+            <div id="result7"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Wie viele Nachbarländer hat Deutschland?</h2>
+            <div>Bitte tippe die richtige Anzahl ein.</div>
+            <input class="form-control" type="number" id="neighboringCountries" placeholder="Anzahl der Nachbarländer">
+            <button onclick="checkAnswer8()">Antwort überprüfen</button>
+            <div id="result8"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Wer ist der Autor des berühmten Dramas „Faust. Der Tragödie erster Teil“?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="author" value="Goethe"> Johann Wolfgang von Goethe
+            </label>
+
+            <label>
+                <input type="radio" name="author" value="Schiller"> Friedrich Schiller
+            </label>
+
+            <label>
+                <input type="radio" name="author" value="Heine"> Heinrich Heine
+            </label>
+
+            <label>
+                <input type="radio" name="author" value="Lessing"> Gotthold Ephraim Lessing
+            </label>
+
+            <button onclick="checkAnswer9()">Antwort überprüfen</button>
+            <div id="result9"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>In welchem Bundesland findet das weltberühmte Oktoberfest statt?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="oktoberfest" value="Bayern"> Berlin
+            </label>
+
+            <label>
+                <input type="radio" name="oktoberfest" value="Berlin"> Bayern
+            </label>
+
+            <label>
+                <input type="radio" name="oktoberfest" value="Hamburg"> Hamburg
+            </label>
+
+            <label>
+                <input type="radio" name="oktoberfest" value="Sachsen"> Sachsen
+            </label>
+
+            <button onclick="checkAnswer10()">Antwort überprüfen</button>
+            <div id="result10"></div>
+
+        </div>
+
+    </div>
+
+    <div class="score-box">
+        Punkte: <span id="punkte-anzeige">0</span>
+    </div>
+
+    <div class="reset">
+        <h2>Quiz zurücksetzen</h2>
+        <button onclick="resetQuiz()">Quiz zurücksetzen</button>
+    </div>
+
+    <div class="next-quiz-container">
+        <a href="sport-freizeit_Quiz.html" class="menue-button">Next Quiz →</a>
+    </div>
+
+
+    <script>
+        let score = 0;
+
+        function checkAnswer1() {
+            if (document.getElementById("federalStates").value === "16") {
+                document.getElementById("result1").innerHTML = "Richtig! Deutschland hat 16 Bundesländer.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result1").innerHTML = "Falsch! Die richtige Antwort ist: 16.";
+                score--;
+                updateScore();
+            }
+
+        }
+
+        function checkAnswer2() {
+            const selected = document.querySelector('input[name="capital"]:checked');
+            
+            if (!selected) {
+                document.getElementById("result2").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Berlin") {
+                document.getElementById("result2").innerHTML = "Richtig! Berlin ist die Hauptstadt von Deutschland.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result2").innerHTML = "Falsch! Die richtige Antwort ist: Berlin.";
+            }
+        }
+
+        function checkAnswer3() {
+            const selected = document.querySelector('input[name="animal"]:checked');
+
+            if (!selected) {
+                document.getElementById("result3").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Adler") {
+                document.getElementById("result3").innerHTML = "Richtig! Der Adler ist das Wappenelement von Deutschland.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result3").innerHTML = "Falsch! Die richtige Antwort ist: Adler.";
+            }
+        }
+
+        function checkAnswer4() {
+            if (document.getElementById("population").value === "83000000") {
+                document.getElementById("result4").innerHTML = "Richtig! Deutschland hat ca. 83 Millionen Einwohner.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result4").innerHTML = "Falsch! Die richtige Antwort ist: ca. 83 Millionen.";
+            }
+        }
+
+        function checkAnswer5() {
+            const selected = document.querySelector('input[name="mountain"]:checked');
+
+            if (!selected) {
+                document.getElementById("result5").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Wand") {
+                document.getElementById("result5").innerHTML = "Richtig! Die Zugspitze ist der höchste Berg Deutschlands.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result5").innerHTML = "Falsch! Die richtige Antwort ist: Zugspitze.";
+            }
+        }
+
+        function checkAnswer6() {
+        const selected = document.querySelector('input[name="largestState"]:checked');
+
+            if (!selected) {
+                document.getElementById("result6").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Bayern") {
+                document.getElementById("result6").innerHTML = "Richtig! Bayern ist das größte Bundesland Deutschlands.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result6").innerHTML = "Falsch! Die richtige Antwort ist: Bayern.";
+            }
+        }
+
+        function checkAnswer7() {
+            if (document.getElementById("berlinerMauer").value === "1989") {
+                document.getElementById("result7").innerHTML = "Richtig! Die Berliner Mauer fiel 1989.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result7").innerHTML = "Falsch! Die richtige Antwort ist: 1989.";
+            }
+        }
+
+        function checkAnswer8() {
+            if (document.getElementById("neighboringCountries").value === "9") {
+                document.getElementById("result8").innerHTML = "Richtig! Deutschland hat 9 Nachbarländer.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result8").innerHTML = "Falsch! Die richtige Antwort ist: 9.";
+            }
+        }
+
+        function checkAnswer9() {
+            const selected = document.querySelector('input[name="author"]:checked');
+
+            if (!selected) {
+                document.getElementById("result9").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Goethe") {
+                document.getElementById("result9").innerHTML = "Richtig! Johann Wolfgang von Goethe ist der Autor von „Faust. Der Tragödie erster Teil“.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result9").innerHTML = "Falsch! Die richtige Antwort ist: Johann Wolfgang von Goethe.";
+            }
+        }
+
+        function checkAnswer10() {
+            const selected = document.querySelector('input[name="oktoberfest"]:checked');
+
+            if (!selected) {
+                document.getElementById("result10").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Berlin") {
+                document.getElementById("result10").innerHTML = "Falsch! Die richtige Antwort ist: Bayern.";
+            } else if (selected.value === "Bayern") {
+                document.getElementById("result10").innerHTML = "Richtig! Das Oktoberfest findet in Bayern statt.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result10").innerHTML = "Falsch! Die richtige Antwort ist: Bayern.";
+            }
+        }
+
+        function updateScore() {
+            document.getElementById("punkte-anzeige").innerHTML = score;
+        }
+
+        function resetQuiz() {
+            score = 0;
+            updateScore();
+
+            
+            const allResults = document.querySelectorAll('[id^="result"]');
+            allResults.forEach(result => result.innerHTML = "");
+
+            
+            const allInputs = document.querySelectorAll('input[type="number"], input[type="text"]');
+            allInputs.forEach(input => input.value = "");
+
+           
+            const allRadios = document.querySelectorAll('input[type="radio"]');
+            allRadios.forEach(radio => radio.checked = false);
+        }
+
+        
+    </script>
+
+</body>
+</html>

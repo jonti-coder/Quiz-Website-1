@@ -1,0 +1,378 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.page {
+  max-width: 960px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Haupt-Karten im Stil deiner .card */
+.auth-card,
+.visual-panel {
+  background: #d3d0d0;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Brand oben */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.8px;
+  color: #333;
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #FF6B6B;
+  color: #FFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* Überschriften */
+.intro {
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.intro h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.intro h1 span {
+  color: #FF6B6B;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #333;
+}
+
+/* Tabs */
+.tabs {
+  position: relative;
+  display: flex;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 4px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+  z-index: 1;
+}
+
+.tab.active {
+  background: #FFF;
+  color: #FF6B6B;
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tab-indicator {
+  display: none;
+}
+
+/* Status-Meldung */
+.notice {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.notice:empty {
+  display: none;
+}
+
+/* Formular */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label-row a {
+  font-size: 13px;
+  color: #FF6B6B;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.label-row a:hover {
+  text-decoration: underline;
+}
+
+.input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.field-icon {
+  position: absolute;
+  left: 12px;
+  color: #666;
+  font-size: 15px;
+  pointer-events: none;
+}
+
+.input-wrap input {
+  width: 100%;
+  padding: 11px 78px 11px 36px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  background: #FFF;
+  color: #333;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input-wrap input:focus {
+  border-color: #FF6B6B;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #555;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.toggle-password:hover {
+  color: #FF6B6B;
+}
+
+.error {
+  font-size: 12px;
+  color: #d63031;
+  min-height: 14px;
+}
+
+.error:empty {
+  display: none;
+}
+
+/* Checkbox */
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.remember input {
+  accent-color: #FF6B6B;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.checkmark {
+  display: none;
+}
+
+/* Submit-Button im Stil deines .quiz-btn */
+.submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: #FF6B6B;
+  color: #FFF;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  margin-top: 4px;
+}
+
+.submit-btn:hover {
+  background: #fa5252;
+}
+
+.submit-btn:active {
+  transform: scale(0.99);
+}
+
+/* Links unter dem Formular */
+.switch-copy,
+.footer-note {
+  text-align: center;
+  font-size: 13px;
+  color: #444;
+  margin-top: 12px;
+}
+
+.switch-copy button,
+.footer-note a {
+  background: none;
+  border: none;
+  color: #FF6B6B;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.switch-copy button:hover,
+.footer-note a:hover {
+  text-decoration: underline;
+}
+
+/* Rechtes Info-Panel */
+.visual-panel {
+  justify-content: space-between;
+  background: #FFF;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #FF6B6B;
+}
+
+.visual-content h2 {
+  font-size: 28px;
+  line-height: 1.25;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.visual-content h2 span {
+  color: #FF6B6B;
+}
+
+.visual-content p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.visual-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.visual-bottom b {
+  color: #FF6B6B;
+}
+
+/* Hilfsklasse für JS */
+.hidden {
+  display: none !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-card,
+  .visual-panel {
+    padding: 20px;
+  }
+
+  .intro h1,
+  .visual-content h2 {
+    font-size: 22px;
+  }
+}
