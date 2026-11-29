@@ -1,0 +1,303 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+header {
+  position: relative;
+  background: #FFF;
+  padding: 20px 16px;
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.header-actions {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.back-btn {
+  background: #f8f9fa;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #FF6B6B;
+  color: #FFF;
+  border-color: #FF6B6B;
+}
+
+header h1 {
+  font-size: 28px;
+  color: #FF6B6B;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 16px;
+  color: #333;
+}
+
+.menu-container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px 30px 20px;
+}
+
+/* Standard-Card im einheitlichen Stil */
+.card {
+  background: #d3d0d0;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card h2 {
+  font-size: 22px;
+  color: #FF6B6B;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #333;
+}
+
+/* Profil-Header-Card */
+.profile-overview {
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  background: #FFF;
+}
+
+.avatar-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #FF6B6B;
+  color: #FFF;
+  font-size: 30px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.member-badge {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 4px;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Statistik-Leiste */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  background: #FFF;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #FF6B6B;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #555;
+  font-weight: 600;
+}
+
+/* Formulare */
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  background: #FFF;
+  color: #333;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #FF6B6B;
+}
+
+/* Haupt-Button */
+.quiz-btn {
+  display: block;
+  width: 100%;
+  background: #FF6B6B;
+  color: #FFF;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  margin-top: 4px;
+}
+
+.quiz-btn:hover {
+  background: #fa5252;
+}
+
+.quiz-btn:active {
+  transform: scale(0.99);
+}
+
+/* Abmelden & Konto löschen Buttons */
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.secondary-btn,
+.danger-btn {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.secondary-btn {
+  background: #FFF;
+  color: #333;
+  border: 1px solid #bbb;
+}
+
+.secondary-btn:hover {
+  background: #f1f3f5;
+}
+
+.danger-btn {
+  background: transparent;
+  color: #c92a2a;
+  border: 2px solid #c92a2a;
+}
+
+.danger-btn:hover {
+  background: #c92a2a;
+  color: #FFF;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header-actions {
+    position: static;
+    justify-content: flex-end;
+    margin-bottom: 12px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+
+  .menu-container {
+    padding: 0 12px 20px 12px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .profile-overview {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .member-badge {
+    margin: 4px auto 0 auto;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}

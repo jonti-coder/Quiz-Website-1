@@ -1,0 +1,281 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+header {
+  position: relative;
+  background: #FFF;
+  padding: 20px 16px;
+  text-align: center;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.header-actions {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.back-btn {
+  background: #f8f9fa;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #FF6B6B;
+  color: #FFF;
+  border-color: #FF6B6B;
+}
+
+.account-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #FF6B6B;
+  color: #FFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.12);
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.account-btn:hover {
+  background: #fa5252;
+  transform: scale(1.05);
+}
+
+header h1 {
+  font-size: 28px;
+  color: #FF6B6B;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 16px;
+  color: #333;
+}
+
+.menu-container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px 20px 20px;
+}
+
+/* Filter-Leiste */
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  flex: 1;
+  min-width: 110px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #FFF;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  border-color: #FF6B6B;
+  color: #FF6B6B;
+}
+
+.filter-btn.active {
+  background: #FF6B6B;
+  color: #FFF;
+  border-color: #FF6B6B;
+}
+
+/* Card im Menü-Look */
+.card {
+  background: #d3d0d0;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card h2 {
+  font-size: 22px;
+  color: #FF6B6B;
+}
+
+.badge {
+  background: #FFF;
+  color: #555;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Ranglisten-Zeilen */
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rank-item {
+  background: #FFF;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease;
+}
+
+.rank-item:hover {
+  transform: translateX(3px);
+}
+
+/* Leichte Hervorhebung für Platz 1–3 */
+.rank-item.top-1 {
+  border-left: 5px solid #FFD700;
+}
+
+.rank-item.top-2 {
+  border-left: 5px solid #C0C0C0;
+}
+
+.rank-item.top-3 {
+  border-left: 5px solid #CD7F32;
+}
+
+.rank-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rank-number {
+  width: 28px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #555;
+}
+
+.player-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.player-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.player-quiz {
+  font-size: 13px;
+  color: #666;
+}
+
+.player-score {
+  font-size: 16px;
+  font-weight: 700;
+  color: #FF6B6B;
+}
+
+/* Button unten */
+.quiz-btn {
+  display: block;
+  width: 100%;
+  background: #FF6B6B;
+  color: #FFF;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.quiz-btn:hover {
+  background: #fa5252;
+}
+
+.quiz-btn:active {
+  transform: scale(0.99);
+}
+
+@media (max-width: 600px) {
+  .header-actions {
+    position: static;
+    justify-content: flex-end;
+    margin-bottom: 12px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+
+  .menu-container {
+    padding: 0 12px 12px 12px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .rank-item {
+    padding: 10px 12px;
+  }
+}
+
+.empty-state {
+  background: #FFF;
+  padding: 20px 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 15px;
+  color: #666;
+}

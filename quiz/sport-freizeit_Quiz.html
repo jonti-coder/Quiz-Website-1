@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Website-Sport&Freizeit</title>
+    <link rel="stylesheet" href="../css/styleheet_sport-freizeit_Quiz.css">
+</head>
+<body>
+
+    <header>
+        <h1>Willkommen zum Sport & Freizeit!</h1>
+        <div class="quiz-info">
+            <p>Beantworte die folgenden Fragen:</p>
+        </div>
+
+        <div class="menu-btn">
+            <a class="menue-button" href="../menu.html">Menu</a>
+        </div>
+    </header>
+
+    <div class="quiz-container">
+
+        <div class="card">
+            <h2>Wie viele Spieler stehen beim Fußball insgesamt (beide Mannschaften zusammen) regulär auf dem Platz?</h2>
+            <div>Bitte tippe die richtige Anzahl ein.</div>
+                                                                                                                                    <!-- 22 --> 
+            <input class="form-control" type="number" id="sf-q1" placeholder="Anzahl der Spieler">
+            <button onclick="checkAnswer1()">Antwort überprüfen</button>
+            <div id="result1"></div>
+        </div>
+
+
+        <div class="card">
+            <h2>Welche Farbe hat das Trikot des Gesamtführenden bei der Tour de France?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+            
+            <label>
+                <input type="radio" name="sf-q2" value="Grün"> Grün
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q2" value="Rot"> Rot
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q2" value="Gelb"> Gelb                                                                <!-- GELB RICHTIG-->  
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q2" value="Weiß"> Weiß   
+            </label>
+
+            <button onclick="checkAnswer2()">Antwort überprüfen</button>
+            <div id="result2"></div>
+        </div>
+        
+
+        <div class="card">
+
+            <h2>In welcher Sportart gibt es den Begriff „Home Run“?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="sf-q3" value="Eishockey"> Eishockey
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q3" value="Baseball"> Baseball                                                            <!-- BASEBALL RICHTIG-->
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q3" value="Basketball"> Basketball
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q3" value="Golf"> Golf
+            </label>
+
+            <button onclick="checkAnswer3()">Antwort überprüfen</button>
+            <div id="result3"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Wie viele Ringe sind auf der olympischen Flagge abgebildet?</h2>
+            <div>Bitte tippe die richtige Anzahl ein.</div>
+
+            <input class="form-control" type="number" id="sf-q4" placeholder="Anzahl der Ringe">                                               <!-- 5-->
+            <button onclick="checkAnswer4()">Antwort überprüfen</button>
+            <div id="result4"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Wie viele Figuren hat jeder Spieler zu Beginn einer Schachpartie?</h2>
+            <div>Bitte tippe die richtige Anzahl ein.</div>
+
+            <input class="form-control" type="number" id="sf-q5" placerholder="Anzahl der Figuren">
+            <button onclick="checkAnswer5()">Antwort überprüfen</button>                                                                           <!-- 16-->
+            <div id="result5"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Welches Brettspiel ist bekannt für Straßen wie die „Schlossallee“ und den „Opernplatz“?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="sf-q6" value="Risiko"> Risiko
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q6" value="Die Siedler von Catan"> Die Siedler von Catan
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q6" value="Spiel des Lebens"> Spiel des Lebens 
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q6" value="Monopoly"> Monopoly                                                                   <!-- MONOPOLY RICHTIG-->
+            </label>
+
+            <button onclick="checkAnswer6()">Antwort überprüfen</button>
+            <div id="result6"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Auf welchem Untergrund werden die French Open im Tennis gespielt?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+            
+            <label>
+                <input type="radio" name="sf-q7" value="Sand (Asche)"> Sand (Asche)                                                 <!-- SAND (ASCHE) RICHTIG-->
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q7" value="Hartplatz"> Hartplatz
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q7" value="Teppich"> Teppich
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q7" value="Rasen"> Rasen
+            </label>
+
+            <button onclick="checkAnswer7()">Antwort überprüfen</button>
+            <div id="result7"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Wie lang ist eine klassische Marathon-Distanz (auf volle Kilometer gerundet)?</h2>                          
+            <div>Bitte tippe die richtige Anzahl ein.</div>                                                                                <!-- 42 RICHTIG-->
+            <input class="form-control" type="number" id="sf-q8" placeholder="Anzahl der Kilometer">
+            <button onclick="checkAnswer8()">Antwort überprüfen</button>
+            <div id="result8"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Welche Karte bedeutet im Fußball den sofortigen Platzverweis?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="sf-q9" value="Gelbe Karte"> Gelbe Karte
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q9" value="Rote Karte"> Rote Karte                                                             <!-- ROTE KARTE RICHTIG-->
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q9" value="Grüne Karte "> Grüne Karte 
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q9" value="Blaue Karte"> Blaue Karte
+            </label>
+
+            <button onclick="checkAnswer9()">Antwort überprüfen</button>
+            <div id="result9"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Welcher deutsche Fußballverein ist mit Abstand der Rekordmeister der Bundesliga?</h2>
+            <div>Bitte klicke die richtige Antwort an.</div>
+
+            <label>
+                <input type="radio" name="sf-q10" value="Borussia Dortmund"> Borussia Dortmund
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q10" value="Hamburger SV "> Hamburger SV 
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q10" value="FC Bayern München"> FC Bayern München
+            </label>
+
+            <label>
+                <input type="radio" name="sf-q10" value="Werder Bremen"> Werder Bremen
+            </label>
+
+            <button onclick="checkAnswer10()">Antwort überprüfen</button>
+            <div id="result10"></div>
+
+        </div>
+
+    </div>
+
+    <div class="score-box">
+        Punkte: <span id="punkte-anzeige">0</span>
+    </div>
+
+    <div class="reset">
+        <h2>Quiz zurücksetzen</h2>
+        <button onclick="resetQuiz()">Quiz zurücksetzen</button>
+    </div>
+
+    <div class="quiz-nav-container">
+        <a href="Germany_Quiz.html" class="menue-button">← Vorheriges Quiz</a>
+        <a href="Film-Musik_Quiz.html" class="menue-button">Next Quiz →</a>
+    </div>
+
+
+
+
+
+
+
+    <script>
+        let score = 0;
+
+        function checkAnswer1() {
+            if (document.getElementById("sf-q1").value === "22") {
+                document.getElementById("result1").innerHTML = "Richtig! Es stehen insgesamt 22 Spieler auf dem Feld.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result1").innerHTML = "Falsch! Die richtige Antwort ist: 22.";
+                score--;
+                updateScore();
+            }
+
+        }
+
+        function checkAnswer2() {
+            const selected = document.querySelector('input[name="sf-q2"]:checked');
+            
+            if (!selected) {
+                document.getElementById("result2").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Gelb") {
+                document.getElementById("result2").innerHTML = "Richtig! Die richtige Antwort ist: Gelb.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result2").innerHTML = "Falsch! Die richtige Antwort ist: Gelb.";
+            }
+        }
+
+        function checkAnswer3() {
+            const selected = document.querySelector('input[name="sf-q3"]:checked');
+
+            if (!selected) {
+                document.getElementById("result3").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Baseball") {
+                document.getElementById("result3").innerHTML = "Richtig! Den Begriff „Home Run“ gibt es in der Sportart Baseball.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result3").innerHTML = "Falsch! Die richtige Antwort ist: Baseball.";
+            }
+        }
+
+        function checkAnswer4() {
+            if (document.getElementById("sf-q4").value === "5") {
+                document.getElementById("result4").innerHTML = "Richtig! Die Olympische Flagge hat 5 Ringe.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result4").innerHTML = "Falsch! Die richtige Antwort ist: 5 Ringe.";
+            }
+        }
+
+        function checkAnswer5() {
+            if (document.getElementById("sf-q5").value === "16") {
+                document.getElementById("result5").innerHTML = "Richtig! Man startet mit 16 Figuren.";
+                score++;
+                updateScore();
+            } else {
+                document.getElementById("result5").innerHTML = "Falsch! Die richtige Antwort ist: 16 Figuren.";
+            }
+        }
+
+        function checkAnswer6() {
+        const selected = document.querySelector('input[name="sf-q6"]:checked');
+
+            if (!selected) {
+                document.getElementById("result6").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Monopoly") {
+                document.getElementById("result6").innerHTML = "Richtig! Das Brettspiel heist Monopoly.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result6").innerHTML = "Falsch! Die richtige Antwort ist: Monopoly.";
+            }
+        }
+
+        function checkAnswer7() {
+        const selected = document.querySelector('input[name="sf-q7"]:checked');
+
+            if (!selected) {
+                document.getElementById("result7").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Sand (Asche)") {
+                document.getElementById("result7").innerHTML = "Richtig! Der Untergrund besteht aus Sand (Asche).";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result7").innerHTML = "Falsch! Die richtige Antwort ist: Sand (Asche).";
+            }
+        }
+
+
+        function checkAnswer8() {
+            if (document.getElementById("sf-q8").value === "42") {
+                document.getElementById("result8").innerHTML = "Richtig! Ein Martahon geht 42 Kilometer lang.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result8").innerHTML = "Falsch! Die richtige Antwort ist: 42 Kilometer.";
+            }
+        }
+
+        function checkAnswer9() {
+            const selected = document.querySelector('input[name="sf-q9"]:checked');
+
+            if (!selected) {
+                document.getElementById("result9").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "Rote Karte") {
+                document.getElementById("result9").innerHTML = "Richtig! Bei einer Roten Karte kriegt man einen Platzverweis.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result9").innerHTML = "Falsch! Die richtige Antwort ist: Rote Karte.";
+            }
+        }
+
+        function checkAnswer10() {
+            const selected = document.querySelector('input[name="sf-q10"]:checked');
+
+            if (!selected) {
+                document.getElementById("result10").innerHTML = "Bitte wähle zuerst eine Antwort aus.";
+                return;
+            }
+
+            if (selected.value === "FC Bayern München") {
+                document.getElementById("result10").innerHTML = "Richtig! FC Bayern ist mit Abstand Rekordmeister in der Bundesliga.";
+                score++;
+                updateScore(); 
+            } else {
+                document.getElementById("result10").innerHTML = "Falsch! Die richtige Antwort ist: FC Bayern München.";
+            }
+        }
+
+        function updateScore() {
+            document.getElementById("punkte-anzeige").innerHTML = score;
+        }
+
+        function resetQuiz() {
+            score = 0;
+            updateScore();
+
+            
+            const allResults = document.querySelectorAll('[id^="result"]');
+            allResults.forEach(result => result.innerHTML = "");
+
+            
+            const allInputs = document.querySelectorAll('input[type="number"], input[type="text"]');
+            allInputs.forEach(input => input.value = "");
+
+           
+            const allRadios = document.querySelectorAll('input[type="radio"]');
+            allRadios.forEach(radio => radio.checked = false);
+        }
+
+        
+    </script>
+
+
+
+</body>
+</html>

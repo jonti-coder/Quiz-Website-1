@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Website – Leaderboard</title>
+  <link rel="stylesheet" href="../css/stylesheet_leaderboard.css">
+</head>
+<body>
+
+  <header>
+    <nav class="header-actions">
+      <a href="menu.html" class="back-btn">&larr; Zurück zum Menü</a>
+      <a href="account.html" class="account-btn" title="Account & Einstellungen">👤</a>
+    </nav>
+
+    <h1>🏆 Leaderboard</h1>
+    <p>Die besten Spieler auf unserer Quiz Website</p>
+  </header>
+
+  <main class="menu-container">
+    <div class="filter-tabs">
+      <button class="filter-btn active" type="button">Alle Quizze</button>
+      <button class="filter-btn" type="button">Deutschland</button>
+      <button class="filter-btn" type="button">Sport & Freizeit</button>
+      <button class="filter-btn" type="button">Film & Musik</button>
+    </div>
+
+  
+    <div class="card">
+      <div class="card-header">
+        <h2>Top Spieler</h2>
+        <span class="badge">Saison 2026</span>
+      </div>
+
+      
+      <div class="leaderboard-list" id="leaderboardList">
+        <p class="empty-state">Noch keine Einträge vorhanden. Spiele ein Quiz, um den ersten Platz zu belegen!</p>
+      </div>
+
+      <a href="menu.html" class="quiz-btn">Neues Quiz starten</a>
+    </div>
+  </main>
+
+</body>
+</html>
